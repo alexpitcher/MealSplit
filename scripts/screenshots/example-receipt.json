@@ -1,0 +1,14 @@
+{
+  "store_name": "Example Grocer",
+  "purchase_date": "2026-12-28T10:30:00",
+  "currency": "GBP",
+  "total_amount": 7.75,
+  "items": [
+    {"name": "Bananas", "quantity": 6, "unit": "piece", "unit_price": 0.25, "total_price": 1.5, "confidence": 0.98},
+    {"name": "Semi skimmed milk 2 pint", "quantity": 1, "unit": "bottle", "unit_price": 1.45, "total_price": 1.45, "confidence": 0.95},
+    {"name": "Free range eggs 12 pack", "quantity": 1, "unit": "pack", "unit_price": 3.1, "total_price": 3.1, "confidence": 0.97},
+    {"name": "Chopped tomatoes 400g", "quantity": 1, "unit": "tin", "unit_price": 0.75, "total_price": 0.75, "confidence": 0.96},
+    {"name": "Penne pasta 500g", "quantity": 1, "unit": "pack", "unit_price": 0.95, "total_price": 0.95, "confidence": 0.96}
+  ],
+  "metadata": {"ocr_engine": "example", "confidence_avg": 0.96}
+}

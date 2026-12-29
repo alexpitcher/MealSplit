@@ -11,6 +11,18 @@ MealSplit helps households split grocery costs fairly by:
 - Calculating fair cost splits based on consumption
 - Optionally syncing settlements to Splitwise
 
+## Screenshots
+
+The real web app with an example user and a made-up receipt.
+
+![Receipts page with an example receipt chosen and ready to upload](docs/screenshots/upload-receipt.png)
+*Uploading a receipt (web app 0.1.0).*
+
+![Receipts page listing the processed receipt with its shop and total](docs/screenshots/receipts.png)
+*The receipt after processing. Its items come from a prepared file, because real scanning needs a Tabscanner account.*
+
+[screenshots.yml](.github/workflows/screenshots.yml) takes them.
+
 ## Tech Stack
 
 - **FastAPI** - Modern web framework for building APIs
